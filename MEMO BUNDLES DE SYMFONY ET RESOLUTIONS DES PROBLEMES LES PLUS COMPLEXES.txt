@@ -1,0 +1,41 @@
+
+Link of the documentation : https://symfony.com/doc/current/bundles.html
+
+A bundle is similar to a plugin in other software, but even better. The core features of Symfony framework are implemented with bundles (FrameworkBundle, SecurityBundle, DebugBundle, etc.). Bundles are also used to add new features in your application via third-party bundles.
+
+Bundles used in your applications must be enabled per environment in the config/bundles.php file:
+
+// config/bundles.php   
+return [
+    // 'all' means that the bundle is enabled for any Symfony environment
+    Symfony\Bundle\FrameworkBundle\FrameworkBundle::class => ['all' => true],
+    // ...
+
+    // this bundle is enabled only in 'dev'
+    Symfony\Bundle\DebugBundle\DebugBundle::class => ['dev' => true],
+    // ...
+
+    // this bundle is enabled only in 'dev' and 'test', so you can't use it in 'prod'
+    Symfony\Bundle\WebProfilerBundle\WebProfilerBundle::class => ['dev' => true, 'test' => true],
+    // ...
+];
+
+Symfony use a lot of bundles to solve great problems (problems that are extremely complex). Example of bundle : KnpPaginatorBundle allows to master a lot of datas with a system of pages. 
+
+Generally, when we use a bundle, we could check :
+
+- The folder config/packages
+
+- The file bundles.php that has a list of bundles 
+
+- The folder vendor that has the dependencies of php. 
+
+If every we use bundles to solve problems of our clients, we'll be proud our ourselves. Every day,  we'll make a lot of money. 
+
+
+Here is a list of important bundles of the framework Symfony :
+
+-
+- 
+    
+  
